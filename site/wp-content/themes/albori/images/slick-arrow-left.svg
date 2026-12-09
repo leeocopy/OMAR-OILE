@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="157" height="157" viewBox="0 0 157 157">
+  <g id="slick-arrow-left" transform="translate(1748 7004.217) rotate(180)">
+    <g id="arrow_next" data-name="arrow/next" transform="translate(1592 6848.217)">
+      <circle id="Oval" cx="77.5" cy="77.5" r="77.5" fill="none" stroke="#3a5322" stroke-miterlimit="10" stroke-width="2"/>
+    </g>
+    <path id="Tracciato_13152" data-name="Tracciato 13152" d="M0,28.784a1,1,0,0,1-.262-.035,1,1,0,0,1-.7-1.225,21.581,21.581,0,0,1,5.008-8.665,28.384,28.384,0,0,1,7.423-4.984A29.789,29.789,0,0,1,4.047,8.812,21.537,21.537,0,0,1-.96.267a1,1,0,0,1,.7-1.23,1,1,0,0,1,1.23.7h0A19.828,19.828,0,0,0,5.462,7.4c3.285,3.285,8.754,5.547,8.809,5.569l2.321.95-2.338.908c-.054.021-5.514,2.168-8.793,5.447A19.87,19.87,0,0,0,.969,28.046,1,1,0,0,1,0,28.784Z" transform="translate(1666.551 6911.824)" fill="#223512"/>
+  </g>
+</svg>

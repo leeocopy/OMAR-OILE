@@ -1,0 +1,174 @@
+/* Albori motion layer — matches brand green/gold, respects reduced motion */
+
+:root {
+  --albori-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --albori-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .albori-reveal,
+  .albori-hero-anim,
+  .home-section-1__img-ulivo,
+  .home-section-1__img-foglia1,
+  .home-section-1__img-foglia2,
+  .product-slide .product-card,
+  .main-cta a,
+  .main-cta .submit {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* ---- Hero entrance ---- */
+.albori-hero-anim {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0);
+  animation: alboriRise 1.05s var(--albori-ease-out) forwards;
+}
+
+.albori-hero-anim--delay-1 { animation-delay: 0.12s; }
+.albori-hero-anim--delay-2 { animation-delay: 0.28s; }
+.albori-hero-anim--delay-3 { animation-delay: 0.44s; }
+
+@keyframes alboriRise {
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* Decorative float on olive tree / leaves */
+@keyframes alboriFloat {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  50% { transform: translate3d(0, -12px, 0) rotate(1.2deg); }
+}
+
+@keyframes alboriFloatSlow {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(4px, -8px, 0); }
+}
+
+.home-section-1__img-ulivo.albori-float {
+  animation: alboriFloat 7s ease-in-out infinite;
+  will-change: transform;
+}
+
+.home-section-1__img-foglia1.albori-float {
+  animation: alboriFloatSlow 5.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+.home-section-1__img-foglia2.albori-float {
+  animation: alboriFloat 6.5s ease-in-out 0.4s infinite;
+  will-change: transform;
+}
+
+/* When Rellax is active, prefer parallax over CSS float */
+html.albori-rellax-on .home-section-1__img-ulivo.albori-float,
+html.albori-rellax-on .home-section-1__img-foglia1.albori-float,
+html.albori-rellax-on .home-section-1__img-foglia2.albori-float {
+  animation: none;
+}
+
+/* ---- Scroll reveal ---- */
+.albori-reveal {
+  opacity: 0;
+  transform: translate3d(0, 40px, 0);
+  transition:
+    opacity 0.9s var(--albori-ease),
+    transform 0.9s var(--albori-ease);
+  will-change: opacity, transform;
+}
+
+.albori-reveal.is-inview {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.albori-reveal--left {
+  transform: translate3d(-36px, 0, 0);
+}
+.albori-reveal--left.is-inview {
+  transform: translate3d(0, 0, 0);
+}
+
+.albori-reveal--right {
+  transform: translate3d(36px, 0, 0);
+}
+.albori-reveal--right.is-inview {
+  transform: translate3d(0, 0, 0);
+}
+
+.albori-reveal--scale {
+  transform: translate3d(0, 24px, 0) scale(0.96);
+}
+.albori-reveal--scale.is-inview {
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+.albori-reveal-stagger > .albori-reveal:nth-child(1) { transition-delay: 0.05s; }
+.albori-reveal-stagger > .albori-reveal:nth-child(2) { transition-delay: 0.14s; }
+.albori-reveal-stagger > .albori-reveal:nth-child(3) { transition-delay: 0.23s; }
+.albori-reveal-stagger > .albori-reveal:nth-child(4) { transition-delay: 0.32s; }
+.albori-reveal-stagger > .albori-reveal:nth-child(5) { transition-delay: 0.41s; }
+
+/* ---- Product cards ---- */
+.product-slide .product-card,
+.product-carousel .product-card {
+  transition:
+    transform 0.45s var(--albori-ease),
+    box-shadow 0.45s var(--albori-ease);
+}
+
+.product-slide .product-card:hover,
+.product-carousel .product-card:hover {
+  transform: translateY(-8px);
+}
+
+.product-card img,
+.product-slide img {
+  transition: transform 0.7s var(--albori-ease);
+}
+
+.product-card:hover img,
+.product-slide:hover img {
+  transform: scale(1.04);
+}
+
+/* ---- CTAs ---- */
+.main-cta a,
+.main-cta .submit,
+a.btn,
+.single_add_to_cart_button {
+  transition:
+    transform 0.35s var(--albori-ease),
+    background-color 0.35s ease,
+    color 0.35s ease,
+    box-shadow 0.35s ease !important;
+}
+
+.main-cta a:hover,
+.main-cta .submit:hover,
+a.btn:hover,
+.single_add_to_cart_button:hover {
+  transform: translateY(-2px) scale(1.02);
+}
+
+/* ---- Payoff scrub helper ---- */
+.payoff-text {
+  will-change: transform;
+}
+
+/* ---- Header soft transition already in theme; reinforce scrolled feel ---- */
+.site-header {
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, padding 0.3s ease;
+}
+
+/* Ensure carousel not stuck hidden */
+.product-carousel.product-carousel--loading-init {
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+}

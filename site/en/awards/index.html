@@ -1,0 +1,541 @@
+﻿<!DOCTYPE html>
+<html lang="en-US" prefix="og: https://ogp.me/ns#">
+<head><meta charset="UTF-8"><script>if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\/7\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf("?")==-1){if(href.indexOf("#")==-1){document.location.href=href+"?nowprocket=1"}else{document.location.href=href.replace("#","?nowprocket=1#")}}else{if(href.indexOf("#")==-1){document.location.href=href+"&nowprocket=1"}else{document.location.href=href.replace("#","&nowprocket=1#")}}}}</script><script>(()=>{class RocketLazyLoadScripts{constructor(){this.v="2.0.5",this.userEvents=["keydown","keyup","mousedown","mouseup","mousemove","mouseover","mouseout","touchmove","touchstart","touchend","touchcancel","wheel","click","dblclick","input"],this.attributeEvents=["onblur","onclick","oncontextmenu","ondblclick","onfocus","onmousedown","onmouseenter","onmouseleave","onmousemove","onmouseout","onmouseover","onmouseup","onmousewheel","onscroll","onsubmit"]}async t(){this.i(),this.o(),/iP(ad|hone)/.test(navigator.userAgent)&&this.h(),this.u(),this.l(this),this.m(),this.k(this),this.p(this),this._(),await Promise.all([this.R(),this.L()]),this.lastBreath=Date.now(),this.S(this),this.P(),this.D(),this.O(),this.M(),await this.C(this.delayedScripts.normal),await this.C(this.delayedScripts.defer),await this.C(this.delayedScripts.async),await this.T(),await this.F(),await this.j(),await this.A(),window.dispatchEvent(new Event("rocket-allScriptsLoaded")),this.everythingLoaded=!0,this.lastTouchEnd&&await new Promise(t=>setTimeout(t,500-Date.now()+this.lastTouchEnd)),this.I(),this.H(),this.U(),this.W()}i(){this.CSPIssue=sessionStorage.getItem("rocketCSPIssue"),document.addEventListener("securitypolicyviolation",t=>{this.CSPIssue||"script-src-elem"!==t.violatedDirective||"data"!==t.blockedURI||(this.CSPIssue=!0,sessionStorage.setItem("rocketCSPIssue",!0))},{isRocket:!0})}o(){window.addEventListener("pageshow",t=>{this.persisted=t.persisted,this.realWindowLoadedFired=!0},{isRocket:!0}),window.addEventListener("pagehide",()=>{this.onFirstUserAction=null},{isRocket:!0})}h(){let t;function e(e){t=e}window.addEventListener("touchstart",e,{isRocket:!0}),window.addEventListener("touchend",function i(o){o.changedTouches[0]&&t.changedTouches[0]&&Math.abs(o.changedTouches[0].pageX-t.changedTouches[0].pageX)<10&&Math.abs(o.changedTouches[0].pageY-t.changedTouches[0].pageY)<10&&o.timeStamp-t.timeStamp<200&&(window.removeEventListener("touchstart",e,{isRocket:!0}),window.removeEventListener("touchend",i,{isRocket:!0}),"INPUT"===o.target.tagName&&"text"===o.target.type||(o.target.dispatchEvent(new TouchEvent("touchend",{target:o.target,bubbles:!0})),o.target.dispatchEvent(new MouseEvent("mouseover",{target:o.target,bubbles:!0})),o.target.dispatchEvent(new PointerEvent("click",{target:o.target,bubbles:!0,cancelable:!0,detail:1,clientX:o.changedTouches[0].clientX,clientY:o.changedTouches[0].clientY})),event.preventDefault()))},{isRocket:!0})}q(t){this.userActionTriggered||("mousemove"!==t.type||this.firstMousemoveIgnored?"keyup"===t.type||"mouseover"===t.type||"mouseout"===t.type||(this.userActionTriggered=!0,this.onFirstUserAction&&this.onFirstUserAction()):this.firstMousemoveIgnored=!0),"click"===t.type&&t.preventDefault(),t.stopPropagation(),t.stopImmediatePropagation(),"touchstart"===this.lastEvent&&"touchend"===t.type&&(this.lastTouchEnd=Date.now()),"click"===t.type&&(this.lastTouchEnd=0),this.lastEvent=t.type,t.composedPath&&t.composedPath()[0].getRootNode()instanceof ShadowRoot&&(t.rocketTarget=t.composedPath()[0]),this.savedUserEvents.push(t)}u(){this.savedUserEvents=[],this.userEventHandler=this.q.bind(this),this.userEvents.forEach(t=>window.addEventListener(t,this.userEventHandler,{passive:!1,isRocket:!0})),document.addEventListener("visibilitychange",this.userEventHandler,{isRocket:!0})}U(){this.userEvents.forEach(t=>window.removeEventListener(t,this.userEventHandler,{passive:!1,isRocket:!0})),document.removeEventListener("visibilitychange",this.userEventHandler,{isRocket:!0}),this.savedUserEvents.forEach(t=>{(t.rocketTarget||t.target).dispatchEvent(new window[t.constructor.name](t.type,t))})}m(){const t="return false",e=Array.from(this.attributeEvents,t=>"data-rocket-"+t),i="["+this.attributeEvents.join("],[")+"]",o="[data-rocket-"+this.attributeEvents.join("],[data-rocket-")+"]",s=(e,i,o)=>{o&&o!==t&&(e.setAttribute("data-rocket-"+i,o),e["rocket"+i]=new Function("event",o),e.setAttribute(i,t))};new MutationObserver(t=>{for(const n of t)"attributes"===n.type&&(n.attributeName.startsWith("data-rocket-")||this.everythingLoaded?n.attributeName.startsWith("data-rocket-")&&this.everythingLoaded&&this.N(n.target,n.attributeName.substring(12)):s(n.target,n.attributeName,n.target.getAttribute(n.attributeName))),"childList"===n.type&&n.addedNodes.forEach(t=>{if(t.nodeType===Node.ELEMENT_NODE)if(this.everythingLoaded)for(const i of[t,...t.querySelectorAll(o)])for(const t of i.getAttributeNames())e.includes(t)&&this.N(i,t.substring(12));else for(const e of[t,...t.querySelectorAll(i)])for(const t of e.getAttributeNames())this.attributeEvents.includes(t)&&s(e,t,e.getAttribute(t))})}).observe(document,{subtree:!0,childList:!0,attributeFilter:[...this.attributeEvents,...e]})}I(){this.attributeEvents.forEach(t=>{document.querySelectorAll("[data-rocket-"+t+"]").forEach(e=>{this.N(e,t)})})}N(t,e){const i=t.getAttribute("data-rocket-"+e);i&&(t.setAttribute(e,i),t.removeAttribute("data-rocket-"+e))}k(t){Object.defineProperty(HTMLElement.prototype,"onclick",{get(){return this.rocketonclick||null},set(e){this.rocketonclick=e,this.setAttribute(t.everythingLoaded?"onclick":"data-rocket-onclick","this.rocketonclick(event)")}})}S(t){function e(e,i){let o=e[i];e[i]=null,Object.defineProperty(e,i,{get:()=>o,set(s){t.everythingLoaded?o=s:e["rocket"+i]=o=s}})}e(document,"onreadystatechange"),e(window,"onload"),e(window,"onpageshow");try{Object.defineProperty(document,"readyState",{get:()=>t.rocketReadyState,set(e){t.rocketReadyState=e},configurable:!0}),document.readyState="loading"}catch(t){console.log("WPRocket DJE readyState conflict, bypassing")}}l(t){this.originalAddEventListener=EventTarget.prototype.addEventListener,this.originalRemoveEventListener=EventTarget.prototype.removeEventListener,this.savedEventListeners=[],EventTarget.prototype.addEventListener=function(e,i,o){o&&o.isRocket||!t.B(e,this)&&!t.userEvents.includes(e)||t.B(e,this)&&!t.userActionTriggered||e.startsWith("rocket-")||t.everythingLoaded?t.originalAddEventListener.call(this,e,i,o):(t.savedEventListeners.push({target:this,remove:!1,type:e,func:i,options:o}),"mouseenter"!==e&&"mouseleave"!==e||t.originalAddEventListener.call(this,e,t.savedUserEvents.push,o))},EventTarget.prototype.removeEventListener=function(e,i,o){o&&o.isRocket||!t.B(e,this)&&!t.userEvents.includes(e)||t.B(e,this)&&!t.userActionTriggered||e.startsWith("rocket-")||t.everythingLoaded?t.originalRemoveEventListener.call(this,e,i,o):t.savedEventListeners.push({target:this,remove:!0,type:e,func:i,options:o})}}J(t,e){this.savedEventListeners=this.savedEventListeners.filter(i=>{let o=i.type,s=i.target||window;return e!==o||t!==s||(this.B(o,s)&&(i.type="rocket-"+o),this.$(i),!1)})}H(){EventTarget.prototype.addEventListener=this.originalAddEventListener,EventTarget.prototype.removeEventListener=this.originalRemoveEventListener,this.savedEventListeners.forEach(t=>this.$(t))}$(t){t.remove?this.originalRemoveEventListener.call(t.target,t.type,t.func,t.options):this.originalAddEventListener.call(t.target,t.type,t.func,t.options)}p(t){let e;function i(e){return t.everythingLoaded?e:e.split(" ").map(t=>"load"===t||t.startsWith("load.")?"rocket-jquery-load":t).join(" ")}function o(o){function s(e){const s=o.fn[e];o.fn[e]=o.fn.init.prototype[e]=function(){return this[0]===window&&t.userActionTriggered&&("string"==typeof arguments[0]||arguments[0]instanceof String?arguments[0]=i(arguments[0]):"object"==typeof arguments[0]&&Object.keys(arguments[0]).forEach(t=>{const e=arguments[0][t];delete arguments[0][t],arguments[0][i(t)]=e})),s.apply(this,arguments),this}}if(o&&o.fn&&!t.allJQueries.includes(o)){const e={DOMContentLoaded:[],"rocket-DOMContentLoaded":[]};for(const t in e)document.addEventListener(t,()=>{e[t].forEach(t=>t())},{isRocket:!0});o.fn.ready=o.fn.init.prototype.ready=function(i){function s(){parseInt(o.fn.jquery)>2?setTimeout(()=>i.bind(document)(o)):i.bind(document)(o)}return"function"==typeof i&&(t.realDomReadyFired?!t.userActionTriggered||t.fauxDomReadyFired?s():e["rocket-DOMContentLoaded"].push(s):e.DOMContentLoaded.push(s)),this},s("on"),s("one"),s("off"),t.allJQueries.push(o)}e=o}t.allJQueries=[],o(window.jQuery),Object.defineProperty(window,"jQuery",{get:()=>e,set(t){o(t)}})}P(){const t=new Map;document.write=document.writeln=function(e){const i=document.currentScript,o=document.createRange(),s=i.parentElement;let n=t.get(i);void 0===n&&(n=i.nextSibling,t.set(i,n));const c=document.createDocumentFragment();o.setStart(c,0),c.appendChild(o.createContextualFragment(e)),s.insertBefore(c,n)}}async R(){return new Promise(t=>{this.userActionTriggered?t():this.onFirstUserAction=t})}async L(){return new Promise(t=>{document.addEventListener("DOMContentLoaded",()=>{this.realDomReadyFired=!0,t()},{isRocket:!0})})}async j(){return this.realWindowLoadedFired?Promise.resolve():new Promise(t=>{window.addEventListener("load",t,{isRocket:!0})})}M(){this.pendingScripts=[];this.scriptsMutationObserver=new MutationObserver(t=>{for(const e of t)e.addedNodes.forEach(t=>{"SCRIPT"!==t.tagName||!t.src||t.noModule||t.isWPRocket||this.pendingScripts.push({script:t,promise:new Promise(e=>{const i=()=>{const i=this.pendingScripts.findIndex(e=>e.script===t);i>=0&&this.pendingScripts.splice(i,1),e()};t.addEventListener("load",i,{isRocket:!0}),t.addEventListener("error",i,{isRocket:!0}),setTimeout(i,1e3)})})})}),this.scriptsMutationObserver.observe(document,{childList:!0,subtree:!0})}async F(){await this.X(),this.pendingScripts.length?(await this.pendingScripts[0].promise,await this.F()):this.scriptsMutationObserver.disconnect()}D(){this.delayedScripts={normal:[],async:[],defer:[]},document.querySelectorAll("script[type$=rocketlazyloadscript]").forEach(t=>{t.hasAttribute("data-rocket-src")?t.hasAttribute("async")&&!1!==t.async?this.delayedScripts.async.push(t):t.hasAttribute("defer")&&!1!==t.defer||"module"===t.getAttribute("data-rocket-type")?this.delayedScripts.defer.push(t):this.delayedScripts.normal.push(t):this.delayedScripts.normal.push(t)})}async _(){await this.L();let t=[];document.querySelectorAll("script[type$=rocketlazyloadscript][data-rocket-src]").forEach(e=>{let i=e.getAttribute("data-rocket-src");if(i&&!i.startsWith("data:")){i.startsWith("//")&&(i=location.protocol+i);try{const o=new URL(i).origin;o!==location.origin&&t.push({src:o,crossOrigin:e.crossOrigin||"module"===e.getAttribute("data-rocket-type")})}catch(t){}}}),t=[...new Map(t.map(t=>[JSON.stringify(t),t])).values()],this.Y(t,"preconnect")}async G(t){if(await this.K(),!0!==t.noModule||!("noModule"in HTMLScriptElement.prototype))return new Promise(e=>{let i;function o(){(i||t).setAttribute("data-rocket-status","executed"),e()}try{if(navigator.userAgent.includes("Firefox/")||""===navigator.vendor||this.CSPIssue)i=document.createElement("script"),[...t.attributes].forEach(t=>{let e=t.nodeName;"type"!==e&&("data-rocket-type"===e&&(e="type"),"data-rocket-src"===e&&(e="src"),i.setAttribute(e,t.nodeValue))}),t.text&&(i.text=t.text),t.nonce&&(i.nonce=t.nonce),i.hasAttribute("src")?(i.addEventListener("load",o,{isRocket:!0}),i.addEventListener("error",()=>{i.setAttribute("data-rocket-status","failed-network"),e()},{isRocket:!0}),setTimeout(()=>{i.isConnected||e()},1)):(i.text=t.text,o()),i.isWPRocket=!0,t.parentNode.replaceChild(i,t);else{const i=t.getAttribute("data-rocket-type"),s=t.getAttribute("data-rocket-src");i?(t.type=i,t.removeAttribute("data-rocket-type")):t.removeAttribute("type"),t.addEventListener("load",o,{isRocket:!0}),t.addEventListener("error",i=>{this.CSPIssue&&i.target.src.startsWith("data:")?(console.log("WPRocket: CSP fallback activated"),t.removeAttribute("src"),this.G(t).then(e)):(t.setAttribute("data-rocket-status","failed-network"),e())},{isRocket:!0}),s?(t.fetchPriority="high",t.removeAttribute("data-rocket-src"),t.src=s):t.src="data:text/javascript;base64,"+window.btoa(unescape(encodeURIComponent(t.text)))}}catch(i){t.setAttribute("data-rocket-status","failed-transform"),e()}});t.setAttribute("data-rocket-status","skipped")}async C(t){const e=t.shift();return e?(e.isConnected&&await this.G(e),this.C(t)):Promise.resolve()}O(){this.Y([...this.delayedScripts.normal,...this.delayedScripts.defer,...this.delayedScripts.async],"preload")}Y(t,e){this.trash=this.trash||[];let i=!0;var o=document.createDocumentFragment();t.forEach(t=>{const s=t.getAttribute&&t.getAttribute("data-rocket-src")||t.src;if(s&&!s.startsWith("data:")){const n=document.createElement("link");n.href=s,n.rel=e,"preconnect"!==e&&(n.as="script",n.fetchPriority=i?"high":"low"),t.getAttribute&&"module"===t.getAttribute("data-rocket-type")&&(n.crossOrigin=!0),t.crossOrigin&&(n.crossOrigin=t.crossOrigin),t.integrity&&(n.integrity=t.integrity),t.nonce&&(n.nonce=t.nonce),o.appendChild(n),this.trash.push(n),i=!1}}),document.head.appendChild(o)}W(){this.trash.forEach(t=>t.remove())}async T(){try{document.readyState="interactive"}catch(t){}this.fauxDomReadyFired=!0;try{await this.K(),this.J(document,"readystatechange"),document.dispatchEvent(new Event("rocket-readystatechange")),await this.K(),document.rocketonreadystatechange&&document.rocketonreadystatechange(),await this.K(),this.J(document,"DOMContentLoaded"),document.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this.K(),this.J(window,"DOMContentLoaded"),window.dispatchEvent(new Event("rocket-DOMContentLoaded"))}catch(t){console.error(t)}}async A(){try{document.readyState="complete"}catch(t){}try{await this.K(),this.J(document,"readystatechange"),document.dispatchEvent(new Event("rocket-readystatechange")),await this.K(),document.rocketonreadystatechange&&document.rocketonreadystatechange(),await this.K(),this.J(window,"load"),window.dispatchEvent(new Event("rocket-load")),await this.K(),window.rocketonload&&window.rocketonload(),await this.K(),this.allJQueries.forEach(t=>t(window).trigger("rocket-jquery-load")),await this.K(),this.J(window,"pageshow");const t=new Event("rocket-pageshow");t.persisted=this.persisted,window.dispatchEvent(t),await this.K(),window.rocketonpageshow&&window.rocketonpageshow({persisted:this.persisted})}catch(t){console.error(t)}}async K(){Date.now()-this.lastBreath>45&&(await this.X(),this.lastBreath=Date.now())}async X(){return document.hidden?new Promise(t=>setTimeout(t)):new Promise(t=>requestAnimationFrame(t))}B(t,e=window){return e===document&&"readystatechange"===t||(e===document&&"DOMContentLoaded"===t||(e===window&&"DOMContentLoaded"===t||(e===window&&"load"===t||e===window&&"pageshow"===t)))}static run(){(new RocketLazyLoadScripts).t()}}RocketLazyLoadScripts.run()})();
+</script>
+	
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<link rel="profile" href="http://gmpg.org/xfn/11">
+    
+	<link rel="alternate" hreflang="en" href="/en/awards/" />
+<link rel="alternate" hreflang="it" href="/premi/" />
+<link rel="alternate" hreflang="x-default" href="/premi/" />
+
+
+
+<!-- Facebook Pixel Code -->
+
+<script type="text/javascript">
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '576770769971121');
+fbq('track', 'PageView');
+</script>
+
+
+
+<!-- End Facebook Pixel Code --><style id="rocket-lazyrender-inline-css">[data-wpr-lazyrender] {content-visibility: auto;}</style><meta name="generator" content="WP Rocket 3.24.3" data-wpr-features="wpr_remove_unused_css wpr_delay_js wpr_minify_js wpr_lazyload_images wpr_lazyload_iframes wpr_preconnect_external_domains wpr_automatic_lazy_rendering wpr_oci wpr_image_dimensions wpr_minify_css wpr_cdn wpr_desktop wpr_insights" /><script>window.wc_add_to_cart_params={ajax_url:'#',wc_ajax_url:'#',cart_url:'/carrello/',checkout_url:'/checkout/'};window.woocommerce_params={ajax_url:'#',wc_ajax_url:'#'};</script>
+<link rel="stylesheet" href="/animations.css">
+</head>
+
+
+<body class="wp-singular page-template page-template-page-premi page-template-page-premi-php page page-id-1788 wp-custom-logo wp-embed-responsive wp-theme-understrap wp-child-theme-albori theme-understrap woocommerce-no-js understrap-no-sidebar" itemscope itemtype="http://schema.org/WebSite">
+
+<!-- GTM Container placement set to automatic -->
+<!-- Google Tag Manager (noscript) -->
+				
+<!-- End Google Tag Manager (noscript) -->
+<!-- Google Tag Manager (noscript) -->
+
+<!-- End Google Tag Manager (noscript) --><div  class="site" id="page">
+
+<header  id="masthead" class="site-header d-flex justify-content-between align-items-center">
+
+    <div  class="site-header-left d-flex align-items-center gap-30">
+        
+        <div class="site-header-logo">
+            <a href="/en/">
+            <img width="168" height="70" src="/wp-content/uploads/2021/11/albori-logo-verde-desktop.svg" alt="Albori" class="site-header-logo--verde">
+                                    <img width="168" height="70" src="/wp-content/uploads/2021/11/logo-albori-yellow.svg" alt="Albori, le origini del gusto" class="site-header-logo--yellow"/>
+                            </a>
+        </div>
+    </div>
+    
+
+    <div  class="site-header-right d-flex gap-40 align-items-center">
+        <div class="site-header-right__menu-container d-none d-md-block">
+            <div class="site-header-right__menu"><ul id="main-menu" class="menu"><li id="menu-item-1624" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1624"><a href="/en/">Albori</a></li>
+<li id="menu-item-1623" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1623"><a href="/en/our-products/">Our products</a></li>
+<li id="menu-item-517" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-517"><a href="/en/our-boys/">Our boys</a></li>
+<li id="menu-item-523" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-523"><a href="/en/our-olives/">Our Olives</a></li>
+<li id="menu-item-522" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-522"><a href="/en/our-production-process/">Our production process</a></li>
+<li id="menu-item-1625" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1625"><a href="/en/faq/">FAQ</a></li>
+</ul></div>        </div>
+                            <div class="main-cta main-cta--filled-secondary small shop-link d-none d-md-block">
+                <a href="/en/our-products/" target="">Shop</a>
+            </div>
+        
+        <div class="d-flex align-items-center gap-20">
+            <a href="/en/my-account/" class="site-header-right__icon account-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18.577" height="21.605" viewBox="0 0 18.577 21.605">
+                    <path id="Icon_material-account-circle" data-name="Icon material-account-circle" d="M18.084,8.1a4.142,4.142,0,1,1-4.142,4.142A4.136,4.136,0,0,1,18.084,8.1Zm0,19.605A9.941,9.941,0,0,1,9.8,23.26c.041-2.747,5.523-4.252,8.284-4.252s8.242,1.5,8.284,4.252a9.941,9.941,0,0,1-8.284,4.446Z" transform="translate(-8.795 -7.1)" fill="none" stroke="#3a5322" stroke-width="2"/>
+                </svg>
+            </a>
+            <a href="/en/cart/" class="cart-link site-header-right__icon " data-items="0">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24.299" height="23.286" viewBox="0 0 24.299 23.286">
+                    <g id="Icon_feather-shopping-cart" data-name="Icon feather-shopping-cart" transform="translate(1 1)">
+                        <path id="Tracciato_11" data-name="Tracciato 11" d="M14.027,31.014A1.014,1.014,0,1,1,13.014,30,1.014,1.014,0,0,1,14.027,31.014Z" transform="translate(-4.905 -10.742)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+                        <path id="Tracciato_12" data-name="Tracciato 12" d="M30.527,31.014A1.014,1.014,0,1,1,29.514,30,1.014,1.014,0,0,1,30.527,31.014Z" transform="translate(-10.255 -10.742)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+                        <path id="Tracciato_13" data-name="Tracciato 13" d="M1.5,1.5H5.554L8.271,15.072A2.027,2.027,0,0,0,10.3,16.7H20.15a2.027,2.027,0,0,0,2.027-1.632l1.622-8.5H6.568" transform="translate(-1.5 -1.5)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+                    </g>
+                </svg>
+            </a>
+            
+                                    <div class="language-switcher align-items-center gap-10 d-none d-md-flex">
+                <span class="active language-switcher__item text-uppercase">en</span>
+                    
+    <a href="/premi/" class="language-switcher__item text-uppercase">it</a>
+                </div>
+                    </div>
+        <svg class="toggle-menu d-block d-md-none" xmlns="http://www.w3.org/2000/svg" width="67.828" height="50.997" viewBox="0 0 67.828 50.997">
+            <g transform="translate(19748.33 3756.152)">
+                <g class="toggle-menu-closed" transform="translate(-19847 -3799.15)">
+                    <g id="Raggruppa_7122" data-name="Raggruppa 7122" transform="translate(17046.639 11230.999)">
+                        <path id="Tracciato_14353" data-name="Tracciato 14353" d="M42.49,54.264a13.534,13.534,0,0,0-5.011-5.971c-4.845-3.3-11.024-3.179-13.409.308-2.451,3.618-.426,9.148,4.618,12.589a13.506,13.506,0,0,0,7.444,2.481,6.46,6.46,0,0,0,6.357-9.407ZM26.848,50.17a2.112,2.112,0,0,1,1.6-1.017.906.906,0,0,1,.533.153c.588.4.579,1.43-.022,2.306a2.123,2.123,0,0,1-1.608,1.022.96.96,0,0,1-.526-.153C26.232,52.081,26.249,51.052,26.848,50.17Z" transform="translate(-16971 -11216.804)" fill="#fff"/>
+                        <path id="Tracciato_14354" data-name="Tracciato 14354" d="M51.386,51.545a13.5,13.5,0,0,0,6.493-4.315c3.812-4.448,4.386-10.6,1.187-13.361-3.323-2.835-9.044-1.438-13.025,3.187a13.533,13.533,0,0,0-3.3,7.126,6.459,6.459,0,0,0,8.64,7.362ZM57.2,36.46a2.109,2.109,0,0,1,.83,1.7.9.9,0,0,1-.215.508c-.459.545-1.484.422-2.285-.272a2.1,2.1,0,0,1-.835-1.712.926.926,0,0,1,.208-.5C55.36,35.631,56.386,35.762,57.2,36.46Z" transform="translate(-16965.754 -11220.405)" fill="#fff"/>
+                        <path id="Tracciato_14355" data-name="Tracciato 14355" d="M61.385,53.641A13.493,13.493,0,0,0,66.2,59.782c4.728,3.45,10.909,3.542,13.412.134,2.567-3.528.725-9.128-4.2-12.74a13.6,13.6,0,0,0-7.363-2.725,6.466,6.466,0,0,0-6.669,9.19Zm15.5,4.62a2.118,2.118,0,0,1-1.624.962.886.886,0,0,1-.524-.179c-.583-.413-.541-1.443.1-2.3a2.076,2.076,0,0,1,1.644-.965.886.886,0,0,1,.513.167c.564.418.516,1.449-.113,2.315Z" transform="translate(-16960.908 -11217.192)" fill="#fff"/>
+                        <path id="Tracciato_14356" data-name="Tracciato 14356" d="M57.317,58.357a13.534,13.534,0,0,0-7.278,2.8c-4.685,3.511-6.584,9.4-4.058,12.783,2.62,3.489,8.513,3.367,13.407-.276a13.585,13.585,0,0,0,4.762-6.241,6.471,6.471,0,0,0-6.834-9.071ZM48.364,71.82a2.121,2.121,0,0,1-.441-1.836.887.887,0,0,1,.321-.447c.57-.442,1.539-.094,2.173.764a2.064,2.064,0,0,1,.437,1.853.873.873,0,0,1-.307.443C49.981,73.026,49.007,72.676,48.364,71.82Z" transform="translate(-16965.174 -11213.482)" fill="#fff"/>
+                    </g>
+                </g>
+                <g class="toggle-menu-opened" transform="translate(-1252.18 -2019.43)">
+                    <path id="Tracciato_14354-2" data-name="Tracciato 14354" d="M51.386,51.545a13.5,13.5,0,0,0,6.493-4.315c3.812-4.448,4.386-10.6,1.187-13.361-3.323-2.835-9.044-1.438-13.025,3.187a13.533,13.533,0,0,0-3.3,7.126,6.459,6.459,0,0,0,8.64,7.362ZM57.2,36.46a2.109,2.109,0,0,1,.83,1.7.9.9,0,0,1-.215.508c-.459.545-1.484.422-2.285-.272a2.1,2.1,0,0,1-.835-1.712.926.926,0,0,1,.208-.5C55.36,35.631,56.386,35.762,57.2,36.46Z" transform="translate(-18501.148 -1766.406)" fill="#FFD380"/>
+                    <path id="Tracciato_14355-2" data-name="Tracciato 14355" d="M61.385,53.641A13.493,13.493,0,0,0,66.2,59.782c4.728,3.45,10.909,3.542,13.412.134,2.567-3.528.725-9.128-4.2-12.74a13.6,13.6,0,0,0-7.363-2.725,6.466,6.466,0,0,0-6.669,9.19Zm15.5,4.62a2.118,2.118,0,0,1-1.624.962.886.886,0,0,1-.524-.179c-.583-.413-.541-1.443.1-2.3a2.076,2.076,0,0,1,1.644-.965.886.886,0,0,1,.513.167c.564.418.516,1.449-.113,2.315Z" transform="translate(-18520.041 -1754.56)" fill="#FFD380"/>
+                    <path id="Tracciato_15016" data-name="Tracciato 15016" d="M52.441,51.545a13.5,13.5,0,0,1-6.493-4.315c-3.812-4.448-4.386-10.6-1.187-13.361,3.323-2.835,9.044-1.438,13.024,3.187a13.533,13.533,0,0,1,3.3,7.126,6.459,6.459,0,0,1-8.64,7.362ZM46.63,36.46a2.109,2.109,0,0,0-.83,1.7.9.9,0,0,0,.215.508c.459.545,1.483.422,2.285-.272a2.1,2.1,0,0,0,.835-1.712.926.926,0,0,0-.208-.5C48.467,35.631,47.441,35.762,46.63,36.46Z" transform="translate(-18527.148 -1766.406)" fill="#FFD380"/>
+                    <path id="Tracciato_15017" data-name="Tracciato 15017" d="M80.226,53.641a13.493,13.493,0,0,1-4.815,6.141C70.683,63.231,64.5,63.324,62,59.916c-2.567-3.528-.725-9.128,4.2-12.74a13.6,13.6,0,0,1,7.363-2.725,6.466,6.466,0,0,1,6.669,9.19Zm-15.5,4.62a2.118,2.118,0,0,0,1.624.962.886.886,0,0,0,.524-.179c.583-.413.541-1.443-.1-2.3a2.076,2.076,0,0,0-1.644-.965.886.886,0,0,0-.513.167c-.568.418-.522,1.449.109,2.315Z" transform="translate(-18546.041 -1754.56)" fill="#FFD380"/>
+                </g>
+            </g>
+        </svg>
+    </div>
+</header>
+
+ <div  class="site-menu-overlay">
+    <nav class="site-menu-overlay__navigation">
+        
+        <div class="site-menu-overlay__navigation-container"><ul id="main-menu" class="menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1624"><a href="/en/">Albori</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1623"><a href="/en/our-products/">Our products</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-517"><a href="/en/our-boys/">Our boys</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-523"><a href="/en/our-olives/">Our Olives</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-522"><a href="/en/our-production-process/">Our production process</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1625"><a href="/en/faq/">FAQ</a></li>
+</ul></div>                            <div class="main-cta main-cta--filled-secondary small shop-link d-flex">
+                <a href="/en/our-products/" target="">Shop</a>
+            </div>
+                <div class="d-flex justify-content-between flex-column flex-md-row mt-5 gap-20">
+
+                                    <div class="language-switcher align-items-center gap-10">
+                <span class="active language-switcher__item text-uppercase">en</span>
+                    
+    <a href="/premi/" class="language-switcher__item text-uppercase">it</a>
+                </div>
+                        
+            <div class="d-flex gap-10 flex-column-">
+                                        <a href="https://www.facebook.com/Olio-Albori-104888405295286">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="43.169" height="36.975" viewBox="0 0 43.169 36.975">
+                        <g id="Raggruppa_7360" data-name="Raggruppa 7360" transform="translate(-1625.001 -103.265)">
+                            <path id="Tracciato_13153" data-name="Tracciato 13153" d="M23.7,58.656c11.617,0,16.808,14.685,15.71,19.186s-15.2,20.97-28.585,17.244-15-14.818-14.308-23.037S12.085,58.656,23.7,58.656Z" transform="translate(1628.615 44.608)" fill="#FFD380"/>
+                            <path id="Icon_awesome-facebook-f" data-name="Icon awesome-facebook-f" d="M12.381,12.654l.6-4.071H9.241V5.941a1.994,1.994,0,0,1,2.2-2.2h1.7V.275A19.85,19.85,0,0,0,10.12,0c-3.078,0-5.09,1.95-5.09,5.48v3.1H1.609v4.071H5.031V22.5H9.241V12.654Z" transform="translate(1639.213 110.504)" fill="#3a5322"/>
+                        </g>
+                        </svg>
+                        </a>
+                                                                <a href="https://www.instagram.com/olio_albori/">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="43.169" height="36.975" viewBox="0 0 43.169 36.975">
+                            <g id="Raggruppa_7361" data-name="Raggruppa 7361" transform="translate(-1680.001 -103.265)">
+                                <path id="Tracciato_13154" data-name="Tracciato 13154" d="M23.7,58.656c11.617,0,16.808,14.685,15.71,19.186s-15.2,20.97-28.585,17.244-15-14.818-14.308-23.037S12.085,58.656,23.7,58.656Z" transform="translate(1683.615 44.608)" fill="#FFD380"/>
+                                <path id="Icon_awesome-instagram" data-name="Icon awesome-instagram" d="M11.248,7.718a5.768,5.768,0,1,0,5.768,5.768A5.759,5.759,0,0,0,11.248,7.718Zm0,9.517A3.75,3.75,0,1,1,15,13.486a3.757,3.757,0,0,1-3.75,3.75ZM18.6,7.482a1.345,1.345,0,1,1-1.345-1.345A1.342,1.342,0,0,1,18.6,7.482Zm3.82,1.365A6.658,6.658,0,0,0,20.6,4.134a6.7,6.7,0,0,0-4.714-1.817c-1.857-.105-7.424-.105-9.282,0A6.692,6.692,0,0,0,1.891,4.129,6.679,6.679,0,0,0,.074,8.842c-.105,1.857-.105,7.424,0,9.282a6.658,6.658,0,0,0,1.817,4.714A6.71,6.71,0,0,0,6.6,24.655c1.857.105,7.424.105,9.282,0A6.658,6.658,0,0,0,20.6,22.838a6.7,6.7,0,0,0,1.817-4.714c.105-1.857.105-7.419,0-9.277Zm-2.4,11.269a3.8,3.8,0,0,1-2.138,2.138c-1.481.587-4.995.452-6.631.452s-5.155.131-6.631-.452a3.8,3.8,0,0,1-2.138-2.138c-.587-1.481-.452-4.995-.452-6.631S1.9,8.33,2.478,6.855A3.8,3.8,0,0,1,4.617,4.716c1.481-.587,4.995-.452,6.631-.452s5.155-.131,6.631.452a3.8,3.8,0,0,1,2.138,2.138c.587,1.481.452,4.995.452,6.631S20.6,18.641,20.017,20.117Z" transform="translate(1690.34 108.267)" fill="#3a5322"/>
+                            </g>
+                            </svg>
+                        </a>
+                                </div>
+        </div>
+    </nav>
+    
+ </div>
+  <div  class="breadcrumbs">
+    <div  class="container"><nav aria-label="breadcrumbs" class="rank-math-breadcrumb"><p><a href="https://olioalbori.com">Home</a><span class="separator"> - </span><span class="last">Awards</span></p></nav></div>
+</div>
+	<main  class="site-main" id="main">
+
+		
+		            <div  class="page-header mt-5 text-center">
+                <div class="container">
+                    <h1 class="page-header-title benton-400 t0 mb-3 lh-100">Awards</h1>
+                                            <div class="page-header-subtitle benton-400 text-secondary t4">i nostri riconoscimenti</div>
+                                                                <div class="page-header-intro desc2 circular-400 mx-auto mt-4"><p>Albori extra virgin olive oils have been recognised by the Gambero Rosso guide and at leading international competitions. Here are the awards, oil by oil.</p>
+</div>
+                                    </div>
+            </div><!--/.page-header-->
+
+            
+                            <div  class="container mb-5">
+                    <div class="products-premi" id="products-premi">
+                                                <div class="products-premi__anno" data-anno="">
+                            
+                                                                                                <div class="products-premi__product text-center d-flex flex-column justify-content-center align-items-center my-4 my-lg-5">
+                                        
+                                                                                                                                 
+                                            <div class="desc-1 text-secondary">Extra virgin olive oil</div>
+                                            <h2 class="t3 benton-400">Monocultivar Peranzana</h2>
+                                                                                                                        
+                                                                                                                            <div class="products-premi__bollini d-flex justify-content-center gap-15 my-3 my-lg-4 flex-wrap">
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="150" height="150" src="/wp-content/uploads/2026/11/premio-berlin-gooa-silver-2026.webp" alt="Berlin Global Olive Oil Awards 2026: Argento, qualità" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">Berlin Global Olive Oil Awards 2026: Argento, qualità</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="151" height="150" src="/wp-content/uploads/2021/11/premio-berlin-gooa-silver2025.webp" alt="Berlin Global Olive Oil Awards 2025: Silver" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">Berlin Global Olive Oil Awards 2025: Silver</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="151" height="150" src="/wp-content/uploads/2021/11/premio-gambero-rosso-due-foglie-2025.webp" alt="Gambero Rosso, Oli d&#039;Italia 2025: Two Leaves" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">Gambero Rosso, Oli d&#039;Italia 2025: Two Leaves</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="151" height="150" src="/wp-content/uploads/2021/11/premio-joop-japan-silver.webp" alt="Japan Olive Oil Prize 2025: Silver" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">Japan Olive Oil Prize 2025: Silver</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="151" height="150" src="/wp-content/uploads/2021/11/premio-dubaiooc-gold.webp" alt="Dubai Olive Oil Competition 2025, Early Harvest: Gold" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">Dubai Olive Oil Competition 2025, Early Harvest: Gold</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="150" height="105" src="/wp-content/uploads/2026/12/premio-nyiooc-silver-2025.webp" alt="NYIOOC World Olive Oil Competition 2025: Silver Award" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">NYIOOC World Olive Oil Competition 2025: Silver Award</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img fetchpriority="high" width="150" height="150" src="/wp-content/uploads/2026/11/premio-london-iooc-silver-2025.webp" alt="London International Olive Oil Competitions 2025: Argento, qualità" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">London International Olive Oil Competitions 2025: Argento, qualità</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="151" height="150" src="/wp-content/uploads/2021/11/berlinAwardSilver_quality-2024.webp" alt="Berlin Global Olive Oil Awards 2024: Silver, Quality" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">Berlin Global Olive Oil Awards 2024: Silver, Quality</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="151" height="150" src="/wp-content/uploads/2021/11/Gambero-Rosso.webp" alt="Gambero Rosso, Oli d&#039;Italia 2024: Two Leaves" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">Gambero Rosso, Oli d&#039;Italia 2024: Two Leaves</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="151" height="150" src="/wp-content/uploads/2021/11/GOCCIA_ARGENTO_AIPO_2024.webp" alt="AIPO, Silver Drop 2024" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">AIPO, Silver Drop 2024</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="151" height="150" src="/wp-content/uploads/2021/11/NYIOOC-Albori-2024.webp" alt="NYIOOC World Olive Oil Competition 2024: Silver Award" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">NYIOOC World Olive Oil Competition 2024: Silver Award</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="151" height="150" src="/wp-content/uploads/2021/11/MTA_London-2024.webp" alt="MTA London, Mediterranean Taste Awards 2024: Silver" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">MTA London, Mediterranean Taste Awards 2024: Silver</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="150" height="150" src="/wp-content/uploads/2026/11/premio-london-iooc-silver-2024.webp" alt="London International Olive Oil Competitions 2024: Argento, qualità" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">London International Olive Oil Competitions 2024: Argento, qualità</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="150" height="118" src="/wp-content/uploads/2021/11/GamberoRosso2023-150x118.png" alt="Gambero Rosso, Oli d&#039;Italia 2023: listed" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">Gambero Rosso, Oli d&#039;Italia 2023: listed</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="150" height="150" src="/wp-content/uploads/2021/11/NYWorld2023_logo-150x150.png" alt="NYIOOC World Olive Oil Competition 2023: Gold Award" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">NYIOOC World Olive Oil Competition 2023: Gold Award</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="139" height="150" src="/wp-content/uploads/2021/11/SILVER_DROP_AIPO_2023-139x150.png" alt="AIPO, Silver Drop 2023" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">AIPO, Silver Drop 2023</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="150" height="150" src="/wp-content/uploads/2021/11/berlinAwardGold_highPolyphenols-2023-150x150.png" alt="Berlin Global Olive Oil Awards 2023: Gold, High Polyphenols" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">Berlin Global Olive Oil Awards 2023: Gold, High Polyphenols</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="150" height="150" src="/wp-content/uploads/2021/11/MTA_London-150x150.png" alt="MTA London, Mediterranean Taste Awards 2023: Gold" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">MTA London, Mediterranean Taste Awards 2023: Gold</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="150" height="150" src="/wp-content/uploads/2021/11/LodoGuide_PeranzanaBollino-150x150.png" alt="Lodo&#039;s Selection 2023: 90.90/100" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">Lodo&#039;s Selection 2023: 90.90/100</figcaption>
+                                                                                                            </figure>
+                                                                                            </div>
+                                        
+                                        
+                                                                                                                                 
+                                            <div class="main-cta main-cta--filled-primary mt-3 mt-lg-4 d-flex justify-content-center">
+                                                <a href="/en/monocultivar-peranzana/" class="d-flex align-items-center" tabindex="0">
+                                                    <span>Buy now</span>
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="12.215" height="19.025" viewBox="0 0 12.215 19.025"><path id="arrow" d="M-16580-9976a12.318,12.318,0,0,0,2.834,4.833,19.363,19.363,0,0,0,5.449,3.451,18.406,18.406,0,0,0-5.449,3.383,12.344,12.344,0,0,0-2.834,4.9" transform="translate(16581.229 9977.23)" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="2"></path></svg>
+                                                </a>
+                                            </div>  
+                                                                                                                        </div>
+                                                                    <div class="products-premi__product text-center d-flex flex-column justify-content-center align-items-center my-4 my-lg-5">
+                                        
+                                                                                                                                 
+                                            <div class="desc-1 text-secondary">Extra virgin olive oil</div>
+                                            <h2 class="t3 benton-400">Soave</h2>
+                                                                                                                        
+                                                                                                                            <div class="products-premi__bollini d-flex justify-content-center gap-15 my-3 my-lg-4 flex-wrap">
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="150" height="150" src="/wp-content/uploads/2026/11/premio-berlin-gooa-bronze-2026.webp" alt="Berlin Global Olive Oil Awards 2026: Bronzo, qualità" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">Berlin Global Olive Oil Awards 2026: Bronzo, qualità</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="150" height="150" src="/wp-content/uploads/2021/11/LodoGuide_SoaveBollino-150x150.png" alt="Lodo&#039;s Selection 2023: 87.67/100" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">Lodo&#039;s Selection 2023: 87.67/100</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="151" height="150" src="/wp-content/uploads/2021/11/Gambero-Rosso.webp" alt="Gambero Rosso, Oli d&#039;Italia 2024: Two Leaves" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">Gambero Rosso, Oli d&#039;Italia 2024: Two Leaves</figcaption>
+                                                                                                            </figure>
+                                                                                            </div>
+                                        
+                                        
+                                                                                                                                 
+                                            <div class="main-cta main-cta--filled-primary mt-3 mt-lg-4 d-flex justify-content-center">
+                                                <a href="/en/soave/" class="d-flex align-items-center" tabindex="0">
+                                                    <span>Buy now</span>
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="12.215" height="19.025" viewBox="0 0 12.215 19.025"><path id="arrow" d="M-16580-9976a12.318,12.318,0,0,0,2.834,4.833,19.363,19.363,0,0,0,5.449,3.451,18.406,18.406,0,0,0-5.449,3.383,12.344,12.344,0,0,0-2.834,4.9" transform="translate(16581.229 9977.23)" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="2"></path></svg>
+                                                </a>
+                                            </div>  
+                                                                                                                        </div>
+                                                                    <div class="products-premi__product text-center d-flex flex-column justify-content-center align-items-center my-4 my-lg-5">
+                                        
+                                                                                                                                 
+                                            <div class="desc-1 text-secondary">Extra virgin olive oil</div>
+                                            <h2 class="t3 benton-400">Grand Cru</h2>
+                                                                                                                        
+                                                                                                                            <div class="products-premi__bollini d-flex justify-content-center gap-15 my-3 my-lg-4 flex-wrap">
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="151" height="150" src="/wp-content/uploads/2021/11/premio-gambero-rosso-due-foglie-2025.webp" alt="Gambero Rosso, Oli d&#039;Italia 2025: Two Leaves" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">Gambero Rosso, Oli d&#039;Italia 2025: Two Leaves</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="151" height="150" src="/wp-content/uploads/2021/11/premio-joop-japan-silver.webp" alt="Japan Olive Oil Prize 2025: Silver" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">Japan Olive Oil Prize 2025: Silver</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="151" height="150" src="/wp-content/uploads/2021/11/berlinAwardSilver_quality-2024.webp" alt="Berlin Global Olive Oil Awards 2024: Silver, Quality" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">Berlin Global Olive Oil Awards 2024: Silver, Quality</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="151" height="150" src="/wp-content/uploads/2021/11/GOCCIA_ARGENTO_AIPO_2024.webp" alt="AIPO, Silver Drop 2024" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">AIPO, Silver Drop 2024</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="138" height="150" src="/wp-content/uploads/2021/11/gambero-rosso-1foglia-138x150.png" alt="Gambero Rosso, Oli d&#039;Italia 2024: One Leaf" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">Gambero Rosso, Oli d&#039;Italia 2024: One Leaf</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="151" height="150" src="/wp-content/uploads/2021/11/NYIOOC-Albori-2024.webp" alt="NYIOOC World Olive Oil Competition 2024: Silver Award" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">NYIOOC World Olive Oil Competition 2024: Silver Award</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="151" height="150" src="/wp-content/uploads/2021/11/MTA_London-2024.webp" alt="MTA London, Mediterranean Taste Awards 2024: Silver" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">MTA London, Mediterranean Taste Awards 2024: Silver</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="150" height="150" src="/wp-content/uploads/2026/11/premio-london-iooc-silver-2024.webp" alt="London International Olive Oil Competitions 2024: Argento, qualità" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">London International Olive Oil Competitions 2024: Argento, qualità</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="139" height="150" src="/wp-content/uploads/2021/11/BRONZE_DROP_AIPO_2023-139x150.png" alt="AIPO, Bronze Drop 2023" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">AIPO, Bronze Drop 2023</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="150" height="150" src="/wp-content/uploads/2021/11/berlinAwardGold_highPolyphenols-2023-150x150.png" alt="Berlin Global Olive Oil Awards 2023: Gold, High Polyphenols" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">Berlin Global Olive Oil Awards 2023: Gold, High Polyphenols</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="150" height="118" src="/wp-content/uploads/2021/11/GamberoRosso2023-150x118.png" alt="Gambero Rosso, Oli d&#039;Italia 2023: listed" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">Gambero Rosso, Oli d&#039;Italia 2023: listed</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="150" height="150" src="/wp-content/uploads/2021/11/MTA_London-150x150.png" alt="MTA London, Mediterranean Taste Awards 2023: Gold" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">MTA London, Mediterranean Taste Awards 2023: Gold</figcaption>
+                                                                                                            </figure>
+                                                                                                    <figure class="products-premi__award">
+                                                        <div class="products-premi__bollino"><img width="150" height="150" src="/wp-content/uploads/2021/11/LodoGuide_GrandCru-150x150.png" alt="Lodo&#039;s Selection 2023: 88.76/100" /></div>
+                                                                                                                    <figcaption class="products-premi__caption">Lodo&#039;s Selection 2023: 88.76/100</figcaption>
+                                                                                                            </figure>
+                                                                                            </div>
+                                        
+                                        
+                                                                                                                                 
+                                            <div class="main-cta main-cta--filled-primary mt-3 mt-lg-4 d-flex justify-content-center">
+                                                <a href="/en/grand-cru/" class="d-flex align-items-center" tabindex="0">
+                                                    <span>Buy now</span>
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="12.215" height="19.025" viewBox="0 0 12.215 19.025"><path id="arrow" d="M-16580-9976a12.318,12.318,0,0,0,2.834,4.833,19.363,19.363,0,0,0,5.449,3.451,18.406,18.406,0,0,0-5.449,3.383,12.344,12.344,0,0,0-2.834,4.9" transform="translate(16581.229 9977.23)" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="2"></path></svg>
+                                                </a>
+                                            </div>  
+                                                                                                                        </div>
+                                                                                    
+                        </div>
+                                            </div>
+                </div>
+                        
+				
+
+	</main><!-- #main -->
+
+
+<div data-wpr-lazyrender="1" class="site-footer pb-4 pt-5 bg-primary text-white mt-5">
+    <div  class="container-fluid">
+        <div class="row">
+                                                <div class="col-12 d-md-none mb-5 mb-md-0">
+                        <div class="circular-400 site-footer__menu-pretitle mb-3">Language</div>
+                        <div class="language- d-flex align-items-center gap-10">
+                            <span class="active language-switcher__item text-uppercase">en</span>
+                            
+    <a href="/premi/" class="language-switcher__item text-uppercase">it</a>
+                            </div>
+                    </div>
+                            <div class="col-md-3 mb-5 mb-md-0">
+                                <div class="circular-400 site-footer__menu-pretitle mb-3">Useful Pages</div>
+                <div class="menu-useful-pages-container"><ul id="footer-menu-right" class="site-footer__menu list-unstyled m-0 p-0"><li id="menu-item-1827" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1827"><a href="/rassegna-stampa/">Press Area</a></li>
+<li id="menu-item-1826" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1826"><a href="/en/faq/">FAQ</a></li>
+<li id="menu-item-1828" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-1788 current_page_item menu-item-1828"><a href="/en/awards/" aria-current="page">Awards</a></li>
+</ul></div>                                                    <div class="main-cta main-cta--outlined-white mt-4 d-none d-md-flex">
+                    <a class="d-flex align-items-center" href="/en/contact-us/">Contact us<svg xmlns="http://www.w3.org/2000/svg" width="12.215" height="19.025" viewBox="0 0 12.215 19.025">  <g id="Raggruppa_6941" data-name="Raggruppa 6941" transform="translate(-56.271 1.23)"><path id="Tracciato_13152" data-name="Tracciato 13152" d="M-16580-9976a12.318,12.318,0,0,0,2.834,4.833,19.363,19.363,0,0,0,5.449,3.451,18.406,18.406,0,0,0-5.449,3.383,12.344,12.344,0,0,0-2.834,4.9" transform="translate(16637.5 9976)" fill="none" stroke="#3a5322" stroke-linecap="round" stroke-width="2"/></g></svg></a>
+                    </div>
+                            </div>
+            <div class="col-md-3 mb-5 mb-md-0">
+                                <div class="circular-400 site-footer__menu-pretitle mb-3">Our Extra Virgin Olive Oils</div>
+                <div class="menu-our-extra-virgin-olive-oils-container"><ul id="footer-menu-center" class="site-footer__menu list-unstyled m-0 p-0"><li id="menu-item-1822" class="menu-item menu-item-type-post_type menu-item-object-product menu-item-1822"><a href="/en/monocultivar-peranzana/">Monocultivar Peranzana</a></li>
+<li id="menu-item-1823" class="menu-item menu-item-type-post_type menu-item-object-product menu-item-1823"><a href="/en/soave/">Soave</a></li>
+<li id="menu-item-1824" class="menu-item menu-item-type-post_type menu-item-object-product menu-item-1824"><a href="/en/grand-cru/">Grand Cru</a></li>
+<li id="menu-item-1825" class="menu-item menu-item-type-post_type menu-item-object-product menu-item-1825"><a href="/en/tasting-kit/">Tasting kit</a></li>
+</ul></div>                                                    <div class="d-flex mt-4">
+                        <a class="btn btn-secondary" href="/en/our-products/" target="">Go to the Shop</a>
+                    </div>
+                            </div>
+            <div class="col-md-3 mb-5 mb-md-0">
+                                <div class="circular-400 site-footer__menu-pretitle mb-3">Pages</div>
+                <div class="menu-pages-container"><ul id="footer-menu-left" class="site-footer__menu list-unstyled m-0 p-0"><li id="menu-item-1816" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1816"><a href="/en/">Homepage</a></li>
+<li id="menu-item-1817" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1817"><a href="/en/our-products/">Our products</a></li>
+<li id="menu-item-1818" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1818"><a href="/en/our-boys/">Our boys</a></li>
+<li id="menu-item-1819" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1819"><a href="/en/our-olives/">Our Olives</a></li>
+<li id="menu-item-1820" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1820"><a href="/en/our-production-process/">Our production process</a></li>
+<li id="menu-item-1821" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1821"><a href="/en/faq/">FAQ</a></li>
+</ul></div>            </div>
+            <div class="col-md-2 d-flex flex-column justify-content-between align-items-lg-end mb-5 mb-md-0">
+                                                    <div class="d-none d-md-block"> 
+                        <div class="circular-400 site-footer__menu-pretitle mb-3">Language</div>
+                        <div class="language-switcher d-flex align-items-center gap-10">
+                            <span class="active language-switcher__item text-uppercase">en</span>
+                            
+    <a href="/premi/" class="language-switcher__item text-uppercase">it</a>
+                            </div>
+                    </div>
+                                <div>
+                    <div class="circular-400 site-footer__menu-pretitle mb-3 text-uppercase">Follow us</div>
+                    <div class="d-flex gap-10">
+                                            <a href="https://www.facebook.com/Olio-Albori-104888405295286">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="43.169" height="36.975" viewBox="0 0 43.169 36.975">
+                                <g id="fb" transform="translate(-1383 -683.68)">
+                                    <g id="Tracciato_13153" data-name="Tracciato 13153" transform="translate(1386.614 625.023)" fill="none">
+                                    <path d="M23.7,58.656c11.617,0,16.808,14.685,15.71,19.186s-15.2,20.97-28.585,17.244-15-14.818-14.308-23.037S12.085,58.656,23.7,58.656Z" stroke="none"/>
+                                    <path d="M 23.70182609558105 59.65621948242188 C 17.88442611694336 59.65621948242188 11.42282676696777 60.97563934326172 6.417026519775391 63.18566131591797 C 0.9593353271484375 65.59519195556641 -2.201984405517578 68.77297973632812 -2.484584808349609 72.13365173339844 C -2.903884887695312 77.12020111083984 -2.303062438964844 81.39198303222656 -0.6988258361816406 84.83032989501953 C 0.3013763427734375 86.97404479980469 1.710544586181641 88.81565856933594 3.489536285400391 90.30403900146484 C 5.512426376342773 91.99647521972656 8.071176528930664 93.28146362304688 11.0947151184082 94.123291015625 C 12.30416679382324 94.46003723144531 13.5708065032959 94.63078308105469 14.85943603515625 94.63078308105469 C 17.50591659545898 94.63078308105469 20.31310653686523 93.92088317871094 23.20300674438477 92.52081298828125 C 25.70354461669922 91.30937194824219 28.20048522949219 89.62083435058594 30.62445640563965 87.50210571289062 C 35.30756759643555 83.40871429443359 38.05682754516602 79.17658233642578 38.44032669067383 77.60520935058594 C 38.72060394287109 76.45682525634766 38.48358535766602 74.40822601318359 37.82177734375 72.25888061523438 C 37.03907775878906 69.71694183349609 35.73997497558594 67.21166229248047 34.16378784179688 65.20451354980469 C 32.17612457275391 62.67341613769531 28.74759674072266 59.65621948242188 23.70182609558105 59.65621948242188 M 23.70182609558105 58.65621948242188 C 35.31891632080078 58.65621948242188 40.51022720336914 73.34170532226562 39.41181564331055 77.84231567382812 C 38.31341552734375 82.3428955078125 24.20938491821289 98.81280517578125 10.82649612426758 95.08665466308594 C -2.556373596191406 91.36050415039062 -4.172195434570312 80.26906585693359 -3.481063842773438 72.04986572265625 C -2.789924621582031 63.83068084716797 12.08472633361816 58.65621948242188 23.70182609558105 58.65621948242188 Z" stroke="none" fill="#ffffff"/>
+                                    </g>
+                                    <path id="Icon_awesome-facebook-f" data-name="Icon awesome-facebook-f" d="M12.381,12.654l.6-4.071H9.241V5.941a1.994,1.994,0,0,1,2.2-2.2h1.7V.275A19.85,19.85,0,0,0,10.12,0c-3.078,0-5.09,1.95-5.09,5.48v3.1H1.609v4.071H5.031V22.5H9.241V12.654Z" transform="translate(1397.212 690.919)" fill="#ffffff"/>
+                                </g>
+                            </svg>
+                        </a>
+                                                                <a href="https://www.instagram.com/olio_albori/">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="43.169" height="36.975" viewBox="0 0 43.169 36.975">
+                                <g id="insta" transform="translate(-1438 -683.68)">
+                                    <g id="Tracciato_13154" data-name="Tracciato 13154" transform="translate(1441.614 625.023)" fill="none">
+                                    <path d="M23.7,58.656c11.617,0,16.808,14.685,15.71,19.186s-15.2,20.97-28.585,17.244-15-14.818-14.308-23.037S12.085,58.656,23.7,58.656Z" stroke="none"/>
+                                    <path d="M 23.70182609558105 59.65621948242188 C 17.88442611694336 59.65621948242188 11.42282676696777 60.97563934326172 6.417026519775391 63.18566131591797 C 0.9593353271484375 65.59519195556641 -2.201984405517578 68.77297973632812 -2.484584808349609 72.13365173339844 C -2.903884887695312 77.12020111083984 -2.303062438964844 81.39198303222656 -0.6988258361816406 84.83032989501953 C 0.3013763427734375 86.97404479980469 1.710544586181641 88.81565856933594 3.489536285400391 90.30403900146484 C 5.512426376342773 91.99647521972656 8.071176528930664 93.28146362304688 11.0947151184082 94.123291015625 C 12.30416679382324 94.46003723144531 13.5708065032959 94.63078308105469 14.85943603515625 94.63078308105469 C 17.50591659545898 94.63078308105469 20.31310653686523 93.92088317871094 23.20300674438477 92.52081298828125 C 25.70354461669922 91.30937194824219 28.20048522949219 89.62083435058594 30.62445640563965 87.50210571289062 C 35.30756759643555 83.40871429443359 38.05682754516602 79.17658233642578 38.44032669067383 77.60520935058594 C 38.72060394287109 76.45682525634766 38.48358535766602 74.40822601318359 37.82177734375 72.25888061523438 C 37.03907775878906 69.71694183349609 35.73997497558594 67.21166229248047 34.16378784179688 65.20451354980469 C 32.17612457275391 62.67341613769531 28.74759674072266 59.65621948242188 23.70182609558105 59.65621948242188 M 23.70182609558105 58.65621948242188 C 35.31891632080078 58.65621948242188 40.51022720336914 73.34170532226562 39.41181564331055 77.84231567382812 C 38.31341552734375 82.3428955078125 24.20938491821289 98.81280517578125 10.82649612426758 95.08665466308594 C -2.556373596191406 91.36050415039062 -4.172195434570312 80.26906585693359 -3.481063842773438 72.04986572265625 C -2.789924621582031 63.83068084716797 12.08472633361816 58.65621948242188 23.70182609558105 58.65621948242188 Z" stroke="none" fill="#ffffff"/>
+                                    </g>
+                                    <path id="Icon_awesome-instagram" data-name="Icon awesome-instagram" d="M11.248,7.718a5.768,5.768,0,1,0,5.768,5.768A5.759,5.759,0,0,0,11.248,7.718Zm0,9.517A3.75,3.75,0,1,1,15,13.486a3.757,3.757,0,0,1-3.75,3.75ZM18.6,7.482a1.345,1.345,0,1,1-1.345-1.345A1.342,1.342,0,0,1,18.6,7.482Zm3.82,1.365A6.658,6.658,0,0,0,20.6,4.134a6.7,6.7,0,0,0-4.714-1.817c-1.857-.105-7.424-.105-9.282,0A6.692,6.692,0,0,0,1.891,4.129,6.679,6.679,0,0,0,.074,8.842c-.105,1.857-.105,7.424,0,9.282a6.658,6.658,0,0,0,1.817,4.714A6.71,6.71,0,0,0,6.6,24.655c1.857.105,7.424.105,9.282,0A6.658,6.658,0,0,0,20.6,22.838a6.7,6.7,0,0,0,1.817-4.714c.105-1.857.105-7.419,0-9.277Zm-2.4,11.269a3.8,3.8,0,0,1-2.138,2.138c-1.481.587-4.995.452-6.631.452s-5.155.131-6.631-.452a3.8,3.8,0,0,1-2.138-2.138c-.587-1.481-.452-4.995-.452-6.631S1.9,8.33,2.478,6.855A3.8,3.8,0,0,1,4.617,4.716c1.481-.587,4.995-.452,6.631-.452s5.155-.131,6.631.452a3.8,3.8,0,0,1,2.138,2.138c.587,1.481.452,4.995.452,6.631S20.6,18.641,20.017,20.117Z" transform="translate(1448.34 688.682)" fill="#ffffff"/>
+                                </g>
+                            </svg>
+                        </a>
+                                        </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-info">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <div>© 2026 ALBORI S.R.L. via Porta Croce, 37 - 71036 - Lucera (FG) - P.Iva 04378550711</div>
+                </div>
+                <div class="col-md-4 mt-3 mt-md-0">
+                    <div class="d-flex justify-content-between justify-content-lg-end align-items-center gap-30">
+                        <div>                                                    <a href="/en/privacy-policy/" target="">Privacy policy</a>
+                         |                                                     <a href="/en/cookie-policy/" target="">Cookie Policy</a>
+                        </div>
+                        <div id="backtotop">
+                            <svg width="51" height="51" viewBox="0 0 51 51" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="25.5" cy="25.5" r="25.5" transform="rotate(-90 25.5 25.5)" fill="white"/>
+                                <path d="M26.2071 19.3839C25.8166 18.9934 25.1834 18.9934 24.7929 19.3839L18.4289 25.7479C18.0384 26.1384 18.0384 26.7715 18.4289 27.1621C18.8195 27.5526 19.4526 27.5526 19.8431 27.1621L25.5 21.5052L31.1569 27.1621C31.5474 27.5526 32.1805 27.5526 32.5711 27.1621C32.9616 26.7715 32.9616 26.1384 32.5711 25.7479L26.2071 19.3839ZM25.5 30.9092L26.5 30.9092L26.5 20.091L25.5 20.091L24.5 20.091L24.5 30.9092L25.5 30.9092Z" fill="#3A5322"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</div><!-- #page we need this extra closing tag here -->
+<script type="text/javascript" data-minify="1" src="/wp-content/cache/min/1/up_loader.1.1.0.js?ver=1796134226"></script>
+        <script type="text/javascript">
+            ttd_dom_ready( function() {
+                if (typeof TTDUniversalPixelApi === 'function') {
+                    var universalPixelApi = new TTDUniversalPixelApi();
+                    universalPixelApi.init("2hx6597", ["4m0ottb"], "https://insight.adsrvr.org/track/up");
+                }
+            });
+        </script><script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/en/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/albori/*","/wp-content/themes/understrap/*","/en/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script type="text/javascript" id="mcjs">!function(c,h,i,m,p){m=c.createElement(h),p=c.getElementsByTagName(h)[0],m.async=1,m.src=i,p.parentNode.insertBefore(m,p)}(document,"script","https://chimpstatic.com/mcjs-connected/js/users/873d629f588fff3d2f6510489/1e7f4da1082b7eae4e82e181d.js");</script>        <script type="text/javascript">
+        window.mcPixel = window.mcPixel || {};
+        window.mcPixel._handled = {};
+        window.mcPixel.cartId = 't_35f490e249c42464bc3ae3317de43d';
+        window.mcPixel.parentMap = {};
+                </script>
+        <div data-wpr-lazyrender="1" id="fb-root"></div><script type="text/javascript" id="wc-no-js">
+		(function () {
+			var c = document.body.className;
+			c = c.replace(/woocommerce-no-js/, 'woocommerce-js');
+			document.body.className = c;
+		})();
+		
+</script>
+
+
+
+
+
+
+
+
+
+<script type="text/javascript" id="wp-hooks-js" src="/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
+<script type="text/javascript" id="wp-polyfill-js" src="/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0"></script>
+
+<script type="text/javascript" data-minify="1" id="child-understrap-scripts-js" src="/wp-content/themes/albori/dist/theme.js"></script>
+<script type="text/javascript" id="sourcebuster-js-js" src="/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=11.3.1"></script>
+<script id="wc-order-attribution-js-extra">
+var wc_order_attribution = {"params":{"lifetime":1.0000000000000000818030539140313095458623138256371021270751953125e-5,"session":30,"base64":false,"ajaxurl":"/wp-admin/admin-ajax.php","prefix":"wc_order_attribution_","allowTracking":true},"fields":{"source_type":"current.typ","referrer":"current_add.rf","utm_campaign":"current.cmp","utm_source":"current.src","utm_medium":"current.mdm","utm_content":"current.cnt","utm_id":"current.id","utm_term":"current.trm","utm_source_platform":"current.plt","utm_creative_format":"current.fmt","utm_marketing_tactic":"current.tct","session_entry":"current_add.ep","session_start_time":"current_add.fd","session_pages":"session.pgs","session_count":"udata.vst","user_agent":"udata.uag"}};
+//# sourceURL=wc-order-attribution-js-extra
+</script>
+<script type="text/javascript" id="wc-order-attribution-js" src="/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=11.3.1"></script>
+<script type="text/javascript" id="woo-slp-google-gsi-js" src="https://accounts.google.com/gsi/client"></script>
+<script>window.lazyLoadOptions=[{elements_selector:"img[data-lazy-src],.rocket-lazyload,iframe[data-lazy-src]",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,callback_loaded:function(element){if(element.tagName==="IFRAME"&&element.dataset.rocketLazyload=="fitvidscompatible"){if(element.classList.contains("lazyloaded")){if(typeof window.jQuery!="undefined"){if(jQuery.fn.fitVids){jQuery(element).parent().fitVids()}}}}}},{elements_selector:".rocket-lazyload",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,}];window.addEventListener('LazyLoad::Initialized',function(e){var lazyLoadInstance=e.detail.instance;if(window.MutationObserver){var observer=new MutationObserver(function(mutations){var image_count=0;var iframe_count=0;var rocketlazy_count=0;mutations.forEach(function(mutation){for(var i=0;i<mutation.addedNodes.length;i++){if(typeof mutation.addedNodes[i].getElementsByTagName!=='function'){continue}
+if(typeof mutation.addedNodes[i].getElementsByClassName!=='function'){continue}
+images=mutation.addedNodes[i].getElementsByTagName('img');is_image=mutation.addedNodes[i].tagName=="IMG";iframes=mutation.addedNodes[i].getElementsByTagName('iframe');is_iframe=mutation.addedNodes[i].tagName=="IFRAME";rocket_lazy=mutation.addedNodes[i].getElementsByClassName('rocket-lazyload');image_count+=images.length;iframe_count+=iframes.length;rocketlazy_count+=rocket_lazy.length;if(is_image){image_count+=1}
+if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_count>0){lazyLoadInstance.update()}});var b=document.getElementsByTagName("body")[0];var config={childList:!0,subtree:!0};observer.observe(b,config)}},!1)</script><script data-no-minify="1" async src="/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js"></script>
+
+<script src="/local-fixes.js"></script>
+</body>
+
+</html>
+
+
+<!-- Performance optimized by Redis Object Cache. Learn more: https://wprediscache.com -->
+
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me - Debug: cached@1796793068 -->

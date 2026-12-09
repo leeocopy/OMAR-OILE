@@ -1,0 +1,12 @@
+{
+  "name": "beldi-morocco",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Beldi — Moroccan beldi olive oil & raw honey (AR / FR / EN)",
+  "scripts": {
+    "dev": "npx --yes serve site -l 5173",
+    "start": "npx --yes serve site -l 5173",
+    "web": "npx --yes serve web -l 5174",
+    "mirror": "node scripts/mirror.mjs && node scripts/postprocess.mjs"
+  }
+}
